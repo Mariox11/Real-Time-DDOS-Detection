@@ -1,0 +1,4 @@
+src/ML_training/data/processed*
+src/ML_training/model_tr/models/*
+config/wazuh_indexer_ssl_certs/*
+src/data_selection/UDPLag.csv
